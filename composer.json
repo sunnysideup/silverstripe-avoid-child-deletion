@@ -16,7 +16,8 @@
     "parents and children"
   ],
   "require": {
-    "silverstripe/framework": "^6.0"
+    "silverstripe/framework": "^6.0",
+    "silverstripe/cms": "^6.0"
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
