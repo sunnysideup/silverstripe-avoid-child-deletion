@@ -43,12 +43,14 @@ class AvoidChildDeletion extends Extension
         return $this->canArchive($member);
     }
 
+
     /**
      * @param Member $member - optional
      */
     public function canArchive($member = null)
     {
-        return ! $this->hasChildrenOrIsTooImportant();
+        // return null (not true) so core permission checks are not bypassed
+        return $this->hasChildrenOrIsTooImportant() ? false : null;
     }
 
     protected function hasChildrenOrIsTooImportant(): bool
