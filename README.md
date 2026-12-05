@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/avoid-child-deletion/d/monthly)](https://packagist.org/packages/sunnysideup/avoid-child-deletion)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/avoid-child-deletion/classes.xhtml)
+it should just work ...
 
 
 ## Requirements
